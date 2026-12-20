@@ -1,6 +1,6 @@
 # Gujarat MSME UPI Cash Flow & Credit Risk Analysis (SQL & Power BI)
 
-![Dashboard Preview](gujarat_dashboard.png)
+![Dashboard Preview][(gujarat_dashboard.png)](https://github.com/Sumitk-1/Gujarat-UPI-MSME_Risk-Analysis/blob/main/gujrat%20dashboard.png)
 
 ## 1. Business Objective
 Analyzed **151,000+ UPI transactions (₹148.96M volume)** and **398 MSME profiles** across **14 districts in Gujarat** to evaluate sector-wise loan exposure, transaction ticket distribution, repayment health, and cash flow performance.
